@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Agristack : Farmer ID Card</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <img src="images/agristack.jpeg" alt="AgriStack Logo">
+      <div class="brand-text">Agristack
+        <small>शेतकरी ओळख पत्र</small>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><span class="icon">📊</span> Dashboard</a>
+      <a href="new-farmer.html"><span class="icon">➕</span> New Farmer ID</a>
+      <a href="history.html"><span class="icon">📜</span> Generated Cards History</a>
+      <a href="history.html"><span class="icon">🖨️</span> Print Cards</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="btn btn-danger" id="logoutBtn">Logout</button>
+    </div>
+  </aside>
+  <div class="sidebar-overlay"></div>
+
+  <div class="main-area">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="hamburger" id="hamburger">☰</button>
+        <div>
+          <h2>Agristack : Farmer ID Card</h2>
+          <p class="topbar-sub">शेतकरी ओळख पत्र</p>
+        </div>
+      </div>
+      <div class="topbar-user">
+        <div class="avatar">A</div>
+        <span>admin</span>
+      </div>
+    </header>
+
+    <main class="content page-fade">
+      <div class="stat-grid" id="statGrid">
+        <div class="stat-card">
+          <div class="stat-icon green">🪪</div>
+          <div class="stat-info">
+            <div class="stat-num" id="statTotal">0</div>
+            <div class="stat-label">Total Farmer Cards</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon gold">📅</div>
+          <div class="stat-info">
+            <div class="stat-num" id="statToday">0</div>
+            <div class="stat-label">Today's Generated Cards</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon blue">⬇️</div>
+          <div class="stat-info">
+            <div class="stat-num" id="statDownloads">0</div>
+            <div class="stat-label">Downloaded Cards</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon purple">📁</div>
+          <div class="stat-info">
+            <div class="stat-num" id="statHistory">0</div>
+            <div class="stat-label">History Records</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Quick Actions</h3>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;">
+          <a href="new-farmer.html" class="btn btn-primary">➕ Generate New Farmer ID</a>
+          <a href="history.html" class="btn btn-outline">📜 View History</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Recently Generated Cards</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Photo</th>
+                <th>Farmer ID</th>
+                <th>Name</th>
+                <th>Mobile</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="recentBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

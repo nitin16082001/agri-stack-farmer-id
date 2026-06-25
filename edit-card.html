@@ -1,0 +1,319 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edit Farmer Card — Agristack</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <img src="images/agristack.jpeg" alt="AgriStack Logo">
+      <div class="brand-text">Agristack
+        <small>शेतकरी ओळख पत्र</small>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><span class="icon">📊</span> Dashboard</a>
+      <a href="new-farmer.html"><span class="icon">➕</span> New Farmer ID</a>
+      <a href="history.html"><span class="icon">📜</span> Generated Cards History</a>
+      <a href="history.html"><span class="icon">🖨️</span> Print Cards</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="btn btn-danger" id="logoutBtn">Logout</button>
+    </div>
+  </aside>
+  <div class="sidebar-overlay"></div>
+
+  <div class="main-area">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="hamburger" id="hamburger">☰</button>
+        <div>
+          <h2>Edit Farmer Card</h2>
+          <p class="topbar-sub">शेतकरी ओळख पत्र</p>
+        </div>
+      </div>
+      <div class="topbar-user">
+        <div class="avatar">A</div>
+        <span>admin</span>
+      </div>
+    </header>
+
+    <main class="content page-fade">
+      <div class="panel">
+        <div class="form-header">
+          <h2>Edit Farmer Details</h2>
+          <p>Update the required information and regenerate the Farmer ID Card</p>
+        </div>
+
+        <form id="farmerForm" autocomplete="off" novalidate>
+          <div class="form-grid">
+
+            <div class="form-field full">
+              <label>Upload Farmer Photo <span class="req">*</span></label>
+              <div class="upload-box">
+                <div class="upload-preview" id="photoPreview">📷</div>
+                <div class="upload-info">
+                  <input type="file" id="photoInput" accept="image/*">
+                  <div class="hint">Leave unchanged to keep existing photo.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-field full">
+              <label>Upload Signature <span class="req">*</span></label>
+              <div class="upload-box">
+                <div class="upload-preview" id="signPreview">✍️</div>
+                <div class="upload-info">
+                  <input type="file" id="signInput" accept="image/*">
+                  <div class="hint">Leave unchanged to keep existing signature.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label>नाव (मराठी) — Name in Marathi <span class="req">*</span></label>
+              <input type="text" id="nameMr">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Name (English) <span class="req">*</span></label>
+              <input type="text" id="nameEn">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Date of Birth <span class="req">*</span></label>
+              <input type="date" id="dob">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Gender <span class="req">*</span></label>
+              <select id="gender">
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+              </select>
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Mobile Number <span class="req">*</span></label>
+              <input type="tel" id="mobile" maxlength="10">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Password <span class="req">*</span></label>
+              <input type="text" id="password">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Aadhaar Number <span class="req">*</span></label>
+              <input type="text" id="aadhaar" maxlength="12">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Farmer ID Number <span class="req">*</span></label>
+              <input type="text" id="farmerId">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field full">
+              <label>पत्ता (मराठी) — Address in Marathi <span class="req">*</span></label>
+              <textarea id="addressMr"></textarea>
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field full">
+              <label>Address (English) <span class="req">*</span></label>
+              <textarea id="addressEn"></textarea>
+              <div class="error-msg"></div>
+            </div>
+
+          </div>
+
+          <div class="form-actions">
+            <a href="history.html" class="btn btn-outline">Cancel</a>
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edit Farmer Card — Agristack</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <img src="images/agristack.jpeg" alt="AgriStack Logo">
+      <div class="brand-text">Agristack
+        <small>शेतकरी ओळख पत्र</small>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><span class="icon">📊</span> Dashboard</a>
+      <a href="new-farmer.html"><span class="icon">➕</span> New Farmer ID</a>
+      <a href="history.html"><span class="icon">📜</span> Generated Cards History</a>
+      <a href="history.html"><span class="icon">🖨️</span> Print Cards</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="btn btn-danger" id="logoutBtn">Logout</button>
+    </div>
+  </aside>
+  <div class="sidebar-overlay"></div>
+
+  <div class="main-area">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="hamburger" id="hamburger">☰</button>
+        <div>
+          <h2>Edit Farmer Card</h2>
+          <p class="topbar-sub">शेतकरी ओळख पत्र</p>
+        </div>
+      </div>
+      <div class="topbar-user">
+        <div class="avatar">A</div>
+        <span>admin</span>
+      </div>
+    </header>
+
+    <main class="content page-fade">
+      <div class="panel">
+        <div class="form-header">
+          <h2>Edit Farmer Details</h2>
+          <p>Update the required information and regenerate the Farmer ID Card</p>
+        </div>
+
+        <form id="farmerForm" autocomplete="off" novalidate>
+          <div class="form-grid">
+
+            <div class="form-field full">
+              <label>Upload Farmer Photo <span class="req">*</span></label>
+              <div class="upload-box">
+                <div class="upload-preview" id="photoPreview">📷</div>
+                <div class="upload-info">
+                  <input type="file" id="photoInput" accept="image/*">
+                  <div class="hint">Leave unchanged to keep existing photo.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-field full">
+              <label>Upload Signature <span class="req">*</span></label>
+              <div class="upload-box">
+                <div class="upload-preview" id="signPreview">✍️</div>
+                <div class="upload-info">
+                  <input type="file" id="signInput" accept="image/*">
+                  <div class="hint">Leave unchanged to keep existing signature.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label>नाव (मराठी) — Name in Marathi <span class="req">*</span></label>
+              <input type="text" id="nameMr">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Name (English) <span class="req">*</span></label>
+              <input type="text" id="nameEn">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Date of Birth <span class="req">*</span></label>
+              <input type="date" id="dob">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Gender <span class="req">*</span></label>
+              <select id="gender">
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+              </select>
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Mobile Number <span class="req">*</span></label>
+              <input type="tel" id="mobile" maxlength="10">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Password <span class="req">*</span></label>
+              <input type="text" id="password">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Aadhaar Number <span class="req">*</span></label>
+              <input type="text" id="aadhaar" maxlength="12">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Farmer ID Number <span class="req">*</span></label>
+              <input type="text" id="farmerId">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field full">
+              <label>पत्ता (मराठी) — Address in Marathi <span class="req">*</span></label>
+              <textarea id="addressMr"></textarea>
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field full">
+              <label>Address (English) <span class="req">*</span></label>
+              <textarea id="addressEn"></textarea>
+              <div class="error-msg"></div>
+            </div>
+
+          </div>
+
+          <div class="form-actions">
+            <a href="history.html" class="btn btn-outline">Cancel</a>
+            <button type="button" class="btn btn-outline" id="printPreviewBtn">🖨️ Print (No Save)</button>
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

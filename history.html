@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>History — Agristack : Farmer ID Card</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <img src="images/agristack.jpeg" alt="AgriStack Logo">
+      <div class="brand-text">Agristack
+        <small>शेतकरी ओळख पत्र</small>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><span class="icon">📊</span> Dashboard</a>
+      <a href="new-farmer.html"><span class="icon">➕</span> New Farmer ID</a>
+      <a href="history.html"><span class="icon">📜</span> Generated Cards History</a>
+      <a href="history.html"><span class="icon">🖨️</span> Print Cards</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="btn btn-danger" id="logoutBtn">Logout</button>
+    </div>
+  </aside>
+  <div class="sidebar-overlay"></div>
+
+  <div class="main-area">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="hamburger" id="hamburger">☰</button>
+        <div>
+          <h2>Generated Cards History</h2>
+          <p class="topbar-sub">शेतकरी ओळख पत्र</p>
+        </div>
+      </div>
+      <div class="topbar-user">
+        <div class="avatar">A</div>
+        <span>admin</span>
+      </div>
+    </header>
+
+    <main class="content page-fade">
+      <div class="panel">
+        <div class="table-toolbar">
+          <div class="search-wrap">
+            <span class="icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="Search by Farmer ID or Name...">
+          </div>
+          <a href="new-farmer.html" class="btn btn-primary">➕ New Farmer ID</a>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Photo</th>
+                <th>Farmer ID</th>
+                <th>Name</th>
+                <th>Mobile</th>
+                <th>Date Created</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="historyBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<div class="modal-overlay hidden" id="deleteModal">
+  <div class="modal-box">
+    <div class="modal-icon">🗑️</div>
+    <h3>Delete Record?</h3>
+    <p>This action cannot be undone. The farmer card record will be permanently removed.</p>
+    <div class="modal-actions">
+      <button class="btn btn-outline" id="cancelDelete">Cancel</button>
+      <button class="btn btn-danger" id="confirmDelete">Delete</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

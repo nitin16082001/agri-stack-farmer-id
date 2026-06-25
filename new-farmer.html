@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Farmer ID — Agristack</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <img src="images/agristack.jpeg" alt="AgriStack Logo">
+      <div class="brand-text">Agristack
+        <small>शेतकरी ओळख पत्र</small>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><span class="icon">📊</span> Dashboard</a>
+      <a href="new-farmer.html"><span class="icon">➕</span> New Farmer ID</a>
+      <a href="history.html"><span class="icon">📜</span> Generated Cards History</a>
+      <a href="history.html"><span class="icon">🖨️</span> Print Cards</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="btn btn-danger" id="logoutBtn">Logout</button>
+    </div>
+  </aside>
+  <div class="sidebar-overlay"></div>
+
+  <div class="main-area">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="hamburger" id="hamburger">☰</button>
+        <div>
+          <h2>New Farmer ID</h2>
+          <p class="topbar-sub">शेतकरी ओळख पत्र</p>
+        </div>
+      </div>
+      <div class="topbar-user">
+        <div class="avatar">A</div>
+        <span>admin</span>
+      </div>
+    </header>
+
+    <main class="content page-fade">
+      <div class="panel">
+        <div class="form-header">
+          <h2>Enter Farmer Details</h2>
+          <p>Fill all required information to generate Farmer ID Card</p>
+        </div>
+
+        <form id="farmerForm" autocomplete="off" novalidate>
+          <div class="form-grid">
+
+            <div class="form-field full">
+              <label>Upload Farmer Photo <span class="req">*</span></label>
+              <div class="upload-box">
+                <div class="upload-preview" id="photoPreview">📷</div>
+                <div class="upload-info">
+                  <input type="file" id="photoInput" accept="image/*">
+                  <div class="hint">JPG / PNG, passport-size photo recommended.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-field full">
+              <label>Upload Signature <span class="req">*</span></label>
+              <div class="upload-box">
+                <div class="upload-preview" id="signPreview">✍️</div>
+                <div class="upload-info">
+                  <input type="file" id="signInput" accept="image/*">
+                  <div class="hint">Clear signature image on white background.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label>नाव (मराठी) — Name in Marathi <span class="req">*</span></label>
+              <input type="text" id="nameMr" placeholder="उदा. विशाल यादव">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Name (English) <span class="req">*</span></label>
+              <input type="text" id="nameEn" placeholder="e.g. Vishal Yadav">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Date of Birth <span class="req">*</span></label>
+              <input type="date" id="dob">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Gender <span class="req">*</span></label>
+              <select id="gender">
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+              </select>
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Mobile Number <span class="req">*</span></label>
+              <input type="tel" id="mobile" maxlength="10" placeholder="10 digit mobile number">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Password <span class="req">*</span></label>
+              <div class="password-wrapper">
+                <input type="password" id="password" placeholder="Set a password for this record">
+                <button type="button" id="togglePassword" class="password-toggle">👁️</button>
+              </div>
+
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Aadhaar Number <span class="req">*</span></label>
+              <input type="text" id="aadhaar" maxlength="12" placeholder="12 digit Aadhaar number">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field">
+              <label>Farmer ID Number <span class="req">*</span></label>
+              <input type="text" id="farmerId" placeholder="e.g. 856526261865">
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field full">
+              <label>पत्ता (मराठी) — Address in Marathi <span class="req">*</span></label>
+              <textarea id="addressMr" placeholder="संपूर्ण पत्ता मराठीत लिहा"></textarea>
+              <div class="error-msg"></div>
+            </div>
+
+            <div class="form-field full">
+              <label>Address (English) <span class="req">*</span></label>
+              <textarea id="addressEn" placeholder="Write full address in English"></textarea>
+              <div class="error-msg"></div>
+            </div>
+
+          </div>
+
+          <div class="form-actions">
+            <a href="dashboard.html" class="btn btn-outline">Cancel</a>
+            <button type="button" class="btn btn-outline" id="printPreviewBtn">🖨️ Print (No Save)</button>
+            <button type="submit" class="btn btn-primary">Generate ID Card</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

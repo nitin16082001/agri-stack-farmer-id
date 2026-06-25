@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agristack : Farmer ID Card — Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-fade">
+
+<div class="login-page">
+  <div class="login-card">
+    <div class="login-emblem">
+      <img src="images/agristack.jpeg" alt="AgriStack Logo">
+    </div>
+    <h1>Agristack : Farmer ID Card</h1>
+    <p class="subtitle">शेतकरी ओळख पत्र</p>
+    <p class="tagline">Government Farmer Identification Portal</p>
+
+    <form id="loginForm" autocomplete="off">
+      <div class="field-group">
+        <label for="username">Username</label>
+        <div class="input-wrap">
+          <input type="text" id="username" placeholder="Enter username" autocomplete="username">
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="password">Password</label>
+        <div class="input-wrap">
+          <input type="password" id="password" placeholder="Enter password" autocomplete="current-password">
+          <button type="button" class="toggle-pass" id="togglePass">Show</button>
+        </div>
+      </div>
+
+      <div class="row-between">
+        <label class="remember-me">
+          <input type="checkbox" id="rememberMe">
+          Remember Me
+        </label>
+        <span style="color:#9aa9a1;">Secure Login</span>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Login to Portal</button>
+    </form>
+
+    <div class="login-foot-credentials">
+      | <strong>Welcome To Agristack Portal</strong> &nbsp;|&nbsp;
+    </div>
+    <p class="login-footer-note">© 2026 Agristack · Department of Agriculture · All Rights Reserved</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
